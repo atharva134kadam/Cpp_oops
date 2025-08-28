@@ -1,0 +1,28 @@
+#include<iostream>
+using namespace std;
+class Car
+{
+    string model , color;
+
+    public:
+        void get();
+        void display();
+};
+
+void Car::get()
+{
+    cout<<"Enter car model and color: ";
+    cin>>model>>color;
+}
+
+void Car::display()
+{
+    cout<<"Model is: "<<model<<endl<<"Color is: "<<color;
+}
+
+int main()
+{
+    Car car1;
+    car1.get();
+    car1.display();
+}
