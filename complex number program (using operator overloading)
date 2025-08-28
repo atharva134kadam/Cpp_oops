@@ -1,0 +1,44 @@
+#include <iostream>
+using namespace std;
+
+class Complex {
+    int real, imag;
+
+public:
+    // Default constructor
+    Complex() {
+        real = 0;
+        imag = 0;
+    }
+
+    // Parameterized constructor
+    Complex(int r, int i) {
+        real = r;
+        imag = i;
+    }
+
+    // Print function
+    void print() {
+        cout << real << " + " << imag << "i" << endl;
+    }
+
+    // Operator overloading for +
+    Complex operator +(Complex c) {
+        Complex temp;  
+        temp.real = real + c.real;
+        temp.imag = imag + c.imag;
+        return temp;
+    }
+};
+
+int main() {
+    Complex c1(2, 3), c2(4, 5);
+    Complex c3 = c1 + c2;  // Calls overloaded + operator
+    cout << "First Complex Number: ";
+    c1.print();
+    cout << "Second Complex Number: ";
+    c2.print();
+    cout << "Sum: ";
+    c3.print();
+    return 0;
+}
