@@ -1,0 +1,32 @@
+#include<iostream>
+using namespace std;
+class Car
+{
+    string model;
+    string model1;
+
+    public:
+
+    Car()
+    {
+        model = "Tesla";
+        cout<<"This is "<<model<<endl;
+    }
+
+    Car(string model)
+    {
+        cout<<"This is "<<model<<endl;
+    }
+
+    Car(Car & objcpy)
+    {
+        model1 = objcpy.model;
+        cout<<"(copy) this is "<<model1;
+    }
+};
+int main()
+{
+    Car tesla;
+    Car tata("tata");
+    Car copy = tata;
+}
